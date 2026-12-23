@@ -45,7 +45,7 @@ Muse מקבל בשבילכם כתובת אישית, והיא כמו סיסמה. 
 - השיחות אמיתיות. מבקשים רק מה שבאמת צריך.
 - העוזרת אומרת בתחילת השיחה שהיא עוזרת דיגיטלית, ובשם מי היא מתקשרת. אפשר לבקש שלא תזכיר את השם שלכם.
 - היא מתקשרת רק לעסקים, למספרים ישראליים רגילים, ועד 3 שיחות ביום לכל אחד.
-- שעות השיחות הן ראשון עד חמישי 8:00 עד 20:00, ושישי וערבי חג עד 13:00. לא בשבת ובחג.
+- שעות השיחות הן ראשון עד חמישי 8:00 עד 23:00, ושישי וערבי חג עד 13:00. לא בשבת ובחג.
 - היא לא מוסרת מספרי אשראי, סיסמאות או קודים. לא כותבים אותם בבקשה.
 - היא יכולה לטעות. בתור חשוב כדאי לוודא מול העסק.
 
@@ -66,7 +66,7 @@ Ask Muse to call a business in Israel. A digital assistant phones them, speaks H
 
 **Set it up:** copy the message above and send it to Muse. There is nothing to fill in. When Muse shows six tools, it is connected. Places are limited. Muse gets a personal address for you that works like a password, so don't pass it on. If it doesn't work, the [join page](https://phone-agent-vps.tail78877f.ts.net/join) gives you a finished personal message.
 
-**Good to know:** these are real calls, up to 3 a day per person, to regular Israeli business numbers, Sunday to Thursday 8:00 to 20:00 and until 13:00 on Fridays and holiday eves. The assistant says that it is digital and for whom it calls. It never gives card numbers, passwords or codes. It can make mistakes, so check an important booking with the business.
+**Good to know:** these are real calls, up to 3 a day per person, to regular Israeli business numbers, Sunday to Thursday 8:00 to 23:00 and until 13:00 on Fridays and holiday eves. The assistant says that it is digital and for whom it calls. It never gives card numbers, passwords or codes. It can make mistakes, so check an important booking with the business.
 
 **Privacy:** calls are not recorded by us. A transcript is kept and deleted after 30 days. Requests and calls pass through Twilio, ElevenLabs and Google, and whoever runs the plugin can technically read them.
 
