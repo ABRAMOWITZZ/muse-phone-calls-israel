@@ -16,13 +16,29 @@
 
 ## איך מתקינים
 
-1. נכנסים ל[דף ההצטרפות](https://phone-agent-vps.tail78877f.ts.net/join) וכותבים שם פרטי.
-2. מעתיקים את ההודעה שמופיעה שם ושולחים אותה ל־Muse.
-3. כש־Muse מראה לכם שישה כלים, זה מחובר.
+מעתיקים את ההודעה הזאת ושולחים אותה ל־Muse. היא מוכנה, אין מה למלא.
 
-מספר המקומות מוגבל. אם הם נגמרו, זה כתוב בדף.
+</div>
 
-בהודעה יש כתובת אישית, והיא כמו סיסמה. מי שיש לו אותה יכול להתקשר בשמכם ולקרוא את השיחות שלכם, אז לא מעבירים אותה הלאה. אם היא הגיעה למישהו אחר, כתבו לנו ונחליף אותה.
+```
+Please set up phone calls to businesses in Israel for me. It is an independent plugin that calls a business, speaks Hebrew and reports back.
+
+1. Get my personal address. Send one POST request to https://phone-agent-vps.tail78877f.ts.net/v1/join with this JSON: {"name": "my first name"}. Use my real first name, in Hebrew letters if you can. Do this only once.
+2. The answer contains an "address". Add it as a custom connector called "Phone calls in Israel". It is a remote MCP server. The address already includes my access, so no key or sign-in is needed. Treat it like a password: save it with the connector and don't show it in this chat.
+3. Show me the connector's tools. Don't place a call yet.
+
+These are real calls to real businesses, so always check with me before you place one. If a question comes up during a call, ask me right away.
+
+If the answer says that all places are taken, or something doesn't work, just tell me.
+```
+
+<div dir="rtl" lang="he">
+
+כש־Muse מראה לכם שישה כלים, זה מחובר. מספר המקומות מוגבל, ואם הם נגמרו Muse יגיד לכם.
+
+לא הצליח? אפשר לקבל הודעה אישית מוכנה ב[דף ההצטרפות](https://phone-agent-vps.tail78877f.ts.net/join).
+
+Muse מקבל בשבילכם כתובת אישית, והיא כמו סיסמה. מי שיש לו אותה יכול להתקשר בשמכם ולקרוא את השיחות שלכם, אז לא מעבירים אותה הלאה. אם היא הגיעה למישהו אחר, כתבו לנו ונחליף אותה.
 
 ## מה חשוב לדעת
 
@@ -48,7 +64,7 @@
 
 Ask Muse to call a business in Israel. A digital assistant phones them, speaks Hebrew and comes back with the answer.
 
-**Set it up:** open the [join page](https://phone-agent-vps.tail78877f.ts.net/join), type your first name, copy the message it gives you and send it to Muse. When Muse shows six tools, it is connected. Places are limited. The message holds a personal address that works like a password, so don't pass it on.
+**Set it up:** copy the message above and send it to Muse. There is nothing to fill in. When Muse shows six tools, it is connected. Places are limited. Muse gets a personal address for you that works like a password, so don't pass it on. If it doesn't work, the [join page](https://phone-agent-vps.tail78877f.ts.net/join) gives you a finished personal message.
 
 **Good to know:** these are real calls, up to 3 a day per person, to regular Israeli business numbers, Sunday to Thursday 8:00 to 20:00 and until 13:00 on Fridays and holiday eves. The assistant says that it is digital and for whom it calls. It never gives card numbers, passwords or codes. It can make mistakes, so check an important booking with the business.
 
