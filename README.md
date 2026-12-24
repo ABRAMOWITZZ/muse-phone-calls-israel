@@ -36,6 +36,8 @@ If the answer says that all places are taken, or something doesn't work, just te
 
 כש־Muse מראה לכם שישה כלים, זה מחובר. מספר המקומות מוגבל, ואם הם נגמרו Muse יגיד לכם.
 
+**רוצים לשמוע קודם איך זה נשמע?** מבקשים מ־Muse: ״תעשה שיחת בדיקה לטלפון שלי, 05X-XXXXXXX, ותקבע לי תספורת״. עונים כאילו אתם המספרה. שיחות בדיקה הולכות רק לטלפון אחד שלכם, לא לחברים.
+
 לא הצליח? אפשר לקבל הודעה אישית מוכנה ב[דף ההצטרפות](https://phone-agent-vps.tail78877f.ts.net/join).
 
 Muse מקבל בשבילכם כתובת אישית, והיא כמו סיסמה. מי שיש לו אותה יכול להתקשר בשמכם ולקרוא את השיחות שלכם, אז לא מעבירים אותה הלאה. אם היא הגיעה למישהו אחר, כתבו לנו ונחליף אותה.
@@ -65,6 +67,8 @@ Muse מקבל בשבילכם כתובת אישית, והיא כמו סיסמה. 
 Ask Muse to call a business in Israel. A digital assistant phones them, speaks Hebrew and comes back with the answer.
 
 **Set it up:** copy the message above and send it to Muse. There is nothing to fill in. When Muse shows six tools, it is connected. Places are limited. Muse gets a personal address for you that works like a password, so don't pass it on. If it doesn't work, the [join page](https://phone-agent-vps.tail78877f.ts.net/join) gives you a finished personal message.
+
+**Try it first:** ask Muse for "a test call to my own phone, 05X-XXXXXXX, booking a haircut", and answer as the salon. Test calls only go to one phone of your own, not to friends.
 
 **Good to know:** these are real calls, up to 3 a day per person, to regular Israeli business numbers, Sunday to Thursday 8:00 to 23:00 and until 13:00 on Fridays and holiday eves. The assistant says that it is digital and for whom it calls. It never gives card numbers, passwords or codes. It can make mistakes, so check an important booking with the business.
 
